@@ -1,4 +1,4 @@
-Rapport du 2026-12-18T23:29:43.902091+00:00
+Rapport du 2026-12-19T04:48:07.705071+00:00
 Politique française: 14/15 sources OK | Jeux-Vidéo: 12/13 sources OK | Esport: 28/29 sources OK | High-Tech: 14/15 sources OK | Cinéma: 14/15 sources OK | Sport: 15/15 sources OK | Québec: 13/13 sources OK | Aéronautique: 7/7 sources OK | Finance: 15/15 sources OK
 KO   [Cinéma] Les Inrocks Cinéma - https://www.lesinrocks.com/cinema/feed/ - HTTPError: HTTP Error 404: Not Found
 KO   [Esport] Breakflip - https://www.breakflip.com/feed - HTTPError: HTTP Error 500: Internal Server Error
@@ -20,8 +20,8 @@ OK   [Cinéma] Konbini Cinéma - 12 récent(s), 12 avec image
 OK   [Cinéma] L'Obs Cinéma - 12 récent(s), 0 avec image
 OK   [Cinéma] Le Bleu du Miroir - 3 récent(s), 0 avec image
 OK   [Cinéma] Le Figaro Cinéma - 9 récent(s), 9 avec image
-OK   [Cinéma] Le Monde Cinéma - 3 récent(s), 3 avec image
-OK   [Cinéma] Libération Cinéma - 6 récent(s), 0 avec image
+OK   [Cinéma] Le Monde Cinéma - 2 récent(s), 2 avec image
+OK   [Cinéma] Libération Cinéma - 4 récent(s), 0 avec image
 OK   [Cinéma] Numerama Ciné - 12 récent(s), 12 avec image
 OK   [Cinéma] Télérama Cinéma - 12 récent(s), 11 avec image
 OK   [Cinéma] aVoir-aLire - 5 récent(s), 5 avec image
@@ -55,7 +55,7 @@ OK   [Esport] Team aAa - 20 récent(s), 0 avec image
 OK   [Esport] Tom's Hardware - 0 récent(s), 0 avec image
 OK   [Esport] Xboxygen - 0 récent(s), 0 avec image
 OK   [Finance] 20 Minutes Économie - 12 récent(s), 11 avec image
-OK   [Finance] Alternatives Économiques - 9 récent(s), 7 avec image
+OK   [Finance] Alternatives Économiques - 8 récent(s), 7 avec image
 OK   [Finance] BFM Business - 12 récent(s), 12 avec image
 OK   [Finance] Cryptoast - 12 récent(s), 0 avec image
 OK   [Finance] France Info Économie - 12 récent(s), 11 avec image
@@ -109,18 +109,18 @@ OK   [Politique française] Mediapart - 10 récent(s), 10 avec image
 OK   [Politique française] Public Sénat - 12 récent(s), 12 avec image
 OK   [Politique française] Sud Ouest - 12 récent(s), 12 avec image
 OK   [Politique française] Valeurs actuelles - 10 récent(s), 0 avec image
-OK   [Québec] 24 heures - 7 récent(s), 7 avec image
+OK   [Québec] 24 heures - 6 récent(s), 6 avec image
 OK   [Québec] L'actualité - 12 récent(s), 12 avec image
 OK   [Québec] La Presse - 10 récent(s), 10 avec image
 OK   [Québec] La Presse Grand Montréal - 5 récent(s), 5 avec image
 OK   [Québec] La Presse Politique - 10 récent(s), 10 avec image
 OK   [Québec] Le Devoir - 12 récent(s), 0 avec image
-OK   [Québec] Le Devoir Politique - 3 récent(s), 0 avec image
+OK   [Québec] Le Devoir Politique - 10 récent(s), 0 avec image
 OK   [Québec] Le Journal de Montréal - 12 récent(s), 12 avec image
 OK   [Québec] Le Journal de Québec - 12 récent(s), 12 avec image
 OK   [Québec] Métro - 7 récent(s), 7 avec image
 OK   [Québec] Métro Montréal - 5 récent(s), 5 avec image
-OK   [Québec] Radio-Canada - 12 récent(s), 11 avec image
+OK   [Québec] Radio-Canada - 12 récent(s), 12 avec image
 OK   [Québec] TVA Nouvelles - 12 récent(s), 12 avec image
 OK   [Sport] 20 Minutes Football - 12 récent(s), 11 avec image
 OK   [Sport] 20 Minutes Sport - 12 récent(s), 12 avec image
