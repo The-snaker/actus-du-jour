@@ -1,5 +1,5 @@
-Rapport du 2026-12-23T20:31:46.377290+00:00
-Politique française: 15/15 sources OK | Jeux-Vidéo: 11/13 sources OK | Esport: 26/29 sources OK | High-Tech: 12/15 sources OK | Cinéma: 14/15 sources OK | Sport: 14/15 sources OK | Québec: 13/13 sources OK | Aéronautique: 7/7 sources OK | Finance: 15/15 sources OK
+Rapport du 2026-12-24T05:45:00.970144+00:00
+Politique française: 15/15 sources OK | Jeux-Vidéo: 11/13 sources OK | Esport: 26/29 sources OK | High-Tech: 12/15 sources OK | Cinéma: 14/15 sources OK | Sport: 15/15 sources OK | Québec: 13/13 sources OK | Aéronautique: 7/7 sources OK | Finance: 15/15 sources OK
 KO   [Cinéma] Les Inrocks Cinéma - https://www.lesinrocks.com/cinema/feed/ - HTTPError: HTTP Error 404: Not Found
 KO   [Esport] Breakflip - https://www.breakflip.com/feed - HTTPError: HTTP Error 500: Internal Server Error
 KO   [Esport] Journal du Gamer - https://www.journaldugamer.com/feed/ - HTTPError: HTTP Error 403: Forbidden
@@ -9,9 +9,8 @@ KO   [High-Tech] Journal du Geek - https://www.journaldugeek.com/feed/ - HTTPErr
 KO   [High-Tech] Presse-citron - https://www.presse-citron.net/feed/ - HTTPError: HTTP Error 403: Forbidden
 KO   [Jeux-Vidéo] 01net Jeux vidéo - https://www.01net.com/jeux-video/feed/ - HTTPError: HTTP Error 403: Forbidden
 KO   [Jeux-Vidéo] Journal du Gamer - https://www.journaldugamer.com/feed/ - HTTPError: HTTP Error 403: Forbidden
-KO   [Sport] Foot Mercato - https://www.footmercato.net/flux-rss - HTTPError: HTTP Error 429: Too Many Requests
 OK   [Aéronautique] Aerobuzz - 12 récent(s), 0 avec image
-OK   [Aéronautique] Air Journal - 12 récent(s), 9 avec image
+OK   [Aéronautique] Air Journal - 12 récent(s), 8 avec image
 OK   [Aéronautique] Aviation Magazine - 10 récent(s), 5 avec image
 OK   [Aéronautique] Avions Légendaires - 9 récent(s), 9 avec image
 OK   [Aéronautique] Forces Opérations Blog - 2 récent(s), 0 avec image
@@ -104,7 +103,7 @@ OK   [Politique française] LCP - 12 récent(s), 12 avec image
 OK   [Politique française] Le Figaro - 5 récent(s), 5 avec image
 OK   [Politique française] Le JDD - 12 récent(s), 12 avec image
 OK   [Politique française] Le Monde - 12 récent(s), 12 avec image
-OK   [Politique française] Les Décodeurs - 1 récent(s), 1 avec image
+OK   [Politique française] Les Décodeurs - 2 récent(s), 2 avec image
 OK   [Politique française] Libération - 12 récent(s), 0 avec image
 OK   [Politique française] Mediapart - 10 récent(s), 10 avec image
 OK   [Politique française] Public Sénat - 12 récent(s), 12 avec image
@@ -113,10 +112,10 @@ OK   [Politique française] Valeurs actuelles - 10 récent(s), 0 avec image
 OK   [Québec] 24 heures - 5 récent(s), 5 avec image
 OK   [Québec] L'actualité - 1 récent(s), 1 avec image
 OK   [Québec] La Presse - 10 récent(s), 10 avec image
-OK   [Québec] La Presse Grand Montréal - 1 récent(s), 1 avec image
+OK   [Québec] La Presse Grand Montréal - 2 récent(s), 2 avec image
 OK   [Québec] La Presse Politique - 2 récent(s), 2 avec image
 OK   [Québec] Le Devoir - 12 récent(s), 0 avec image
-OK   [Québec] Le Devoir Politique - 5 récent(s), 0 avec image
+OK   [Québec] Le Devoir Politique - 3 récent(s), 0 avec image
 OK   [Québec] Le Journal de Montréal - 12 récent(s), 12 avec image
 OK   [Québec] Le Journal de Québec - 12 récent(s), 12 avec image
 OK   [Québec] Métro - 7 récent(s), 7 avec image
@@ -127,14 +126,15 @@ OK   [Sport] 20 Minutes Football - 12 récent(s), 12 avec image
 OK   [Sport] 20 Minutes Sport - 12 récent(s), 12 avec image
 OK   [Sport] 90min - 0 récent(s), 0 avec image
 OK   [Sport] But! Football Club - 12 récent(s), 12 avec image
+OK   [Sport] Foot Mercato - 12 récent(s), 12 avec image
 OK   [Sport] France Info Foot - 12 récent(s), 12 avec image
 OK   [Sport] France Info Sport - 12 récent(s), 12 avec image
 OK   [Sport] Le Monde Football - 4 récent(s), 4 avec image
-OK   [Sport] Le Monde Sport - 7 récent(s), 7 avec image
+OK   [Sport] Le Monde Sport - 6 récent(s), 6 avec image
 OK   [Sport] RMC Sport Football - 12 récent(s), 12 avec image
 OK   [Sport] RMC Sport Ligue 1 - 4 récent(s), 4 avec image
 OK   [Sport] RMC Sport Ligue des champions - 0 récent(s), 0 avec image
 OK   [Sport] RMC Sport Premier League - 10 récent(s), 9 avec image
-OK   [Sport] RMC Sport Transferts - 12 récent(s), 12 avec image
+OK   [Sport] RMC Sport Transferts - 11 récent(s), 11 avec image
 OK   [Sport] So Foot - 12 récent(s), 12 avec image
 OK   [Tendances Youtube] YouTube Tendances France - 100 sujet(s)
