@@ -1,4 +1,4 @@
-Rapport du 2026-12-25T00:00:39.093739+00:00
+Rapport du 2026-12-25T05:35:14.822597+00:00
 Politique française: 15/15 sources OK | Jeux-Vidéo: 11/13 sources OK | Esport: 26/29 sources OK | High-Tech: 12/15 sources OK | Cinéma: 14/15 sources OK | Sport: 15/15 sources OK | Québec: 13/13 sources OK | Aéronautique: 7/7 sources OK | Finance: 15/15 sources OK
 KO   [Cinéma] Les Inrocks Cinéma - https://www.lesinrocks.com/cinema/feed/ - HTTPError: HTTP Error 404: Not Found
 KO   [Esport] Breakflip - https://www.breakflip.com/feed - HTTPError: HTTP Error 500: Internal Server Error
@@ -12,7 +12,7 @@ KO   [Jeux-Vidéo] Journal du Gamer - https://www.journaldugamer.com/feed/ - HTT
 OK   [Aéronautique] Aerobuzz - 12 récent(s), 0 avec image
 OK   [Aéronautique] Air Journal - 12 récent(s), 8 avec image
 OK   [Aéronautique] Aviation Magazine - 10 récent(s), 5 avec image
-OK   [Aéronautique] Avions Légendaires - 9 récent(s), 9 avec image
+OK   [Aéronautique] Avions Légendaires - 8 récent(s), 8 avec image
 OK   [Aéronautique] Forces Opérations Blog - 2 récent(s), 0 avec image
 OK   [Aéronautique] Journal de l'Aviation - 11 récent(s), 0 avec image
 OK   [Aéronautique] Opex360 - 10 récent(s), 0 avec image
@@ -57,7 +57,7 @@ OK   [Esport] Team aAa - 20 récent(s), 0 avec image
 OK   [Esport] Tom's Hardware - 0 récent(s), 0 avec image
 OK   [Esport] Xboxygen - 0 récent(s), 0 avec image
 OK   [Finance] 20 Minutes Économie - 12 récent(s), 12 avec image
-OK   [Finance] Alternatives Économiques - 10 récent(s), 9 avec image
+OK   [Finance] Alternatives Économiques - 8 récent(s), 8 avec image
 OK   [Finance] BFM Business - 12 récent(s), 12 avec image
 OK   [Finance] Cryptoast - 12 récent(s), 0 avec image
 OK   [Finance] France Info Économie - 12 récent(s), 12 avec image
@@ -67,7 +67,7 @@ OK   [Finance] L'Obs Économie - 12 récent(s), 7 avec image
 OK   [Finance] Le Figaro Bourse - 12 récent(s), 12 avec image
 OK   [Finance] Le Figaro Conjoncture - 9 récent(s), 9 avec image
 OK   [Finance] Le Figaro Économie - 12 récent(s), 11 avec image
-OK   [Finance] Le Monde Argent - 5 récent(s), 5 avec image
+OK   [Finance] Le Monde Argent - 4 récent(s), 4 avec image
 OK   [Finance] Le Monde Entreprises - 12 récent(s), 12 avec image
 OK   [Finance] Le Monde Économie - 12 récent(s), 12 avec image
 OK   [Finance] Le Revenu - 12 récent(s), 12 avec image
@@ -103,19 +103,19 @@ OK   [Politique française] LCP - 11 récent(s), 11 avec image
 OK   [Politique française] Le Figaro - 3 récent(s), 3 avec image
 OK   [Politique française] Le JDD - 12 récent(s), 12 avec image
 OK   [Politique française] Le Monde - 12 récent(s), 12 avec image
-OK   [Politique française] Les Décodeurs - 3 récent(s), 3 avec image
+OK   [Politique française] Les Décodeurs - 4 récent(s), 4 avec image
 OK   [Politique française] Libération - 12 récent(s), 0 avec image
 OK   [Politique française] Mediapart - 10 récent(s), 9 avec image
 OK   [Politique française] Public Sénat - 3 récent(s), 3 avec image
 OK   [Politique française] Sud Ouest - 12 récent(s), 12 avec image
 OK   [Politique française] Valeurs actuelles - 10 récent(s), 3 avec image
-OK   [Québec] 24 heures - 7 récent(s), 7 avec image
-OK   [Québec] L'actualité - 1 récent(s), 0 avec image
+OK   [Québec] 24 heures - 6 récent(s), 6 avec image
+OK   [Québec] L'actualité - 0 récent(s), 0 avec image
 OK   [Québec] La Presse - 10 récent(s), 10 avec image
 OK   [Québec] La Presse Grand Montréal - 2 récent(s), 2 avec image
 OK   [Québec] La Presse Politique - 2 récent(s), 2 avec image
 OK   [Québec] Le Devoir - 12 récent(s), 0 avec image
-OK   [Québec] Le Devoir Politique - 1 récent(s), 0 avec image
+OK   [Québec] Le Devoir Politique - 0 récent(s), 0 avec image
 OK   [Québec] Le Journal de Montréal - 12 récent(s), 12 avec image
 OK   [Québec] Le Journal de Québec - 12 récent(s), 12 avec image
 OK   [Québec] Métro - 3 récent(s), 3 avec image
