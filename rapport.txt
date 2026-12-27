@@ -1,5 +1,5 @@
-Rapport du 2026-12-27T05:19:58.706848+00:00
-Politique française: 15/15 sources OK | Jeux-Vidéo: 11/13 sources OK | Esport: 26/29 sources OK | High-Tech: 12/15 sources OK | Cinéma: 14/15 sources OK | Sport: 15/15 sources OK | Québec: 13/13 sources OK | Aéronautique: 7/7 sources OK | Finance: 15/15 sources OK
+Rapport du 2026-12-27T16:52:56.359106+00:00
+Politique française: 15/15 sources OK | Jeux-Vidéo: 11/13 sources OK | Esport: 26/29 sources OK | High-Tech: 12/15 sources OK | Cinéma: 14/15 sources OK | Sport: 15/15 sources OK | Québec: 11/13 sources OK | Aéronautique: 7/7 sources OK | Finance: 15/15 sources OK
 KO   [Cinéma] Les Inrocks Cinéma - https://www.lesinrocks.com/cinema/feed/ - HTTPError: HTTP Error 404: Not Found
 KO   [Esport] Breakflip - https://www.breakflip.com/feed - HTTPError: HTTP Error 500: Internal Server Error
 KO   [Esport] Journal du Gamer - https://www.journaldugamer.com/feed/ - HTTPError: HTTP Error 403: Forbidden
@@ -9,26 +9,28 @@ KO   [High-Tech] Journal du Geek - https://www.journaldugeek.com/feed/ - HTTPErr
 KO   [High-Tech] Presse-citron - https://www.presse-citron.net/feed/ - HTTPError: HTTP Error 403: Forbidden
 KO   [Jeux-Vidéo] 01net Jeux vidéo - https://www.01net.com/jeux-video/feed/ - HTTPError: HTTP Error 403: Forbidden
 KO   [Jeux-Vidéo] Journal du Gamer - https://www.journaldugamer.com/feed/ - HTTPError: HTTP Error 403: Forbidden
-OK   [Aéronautique] Aerobuzz - 10 récent(s), 0 avec image
-OK   [Aéronautique] Air Journal - 12 récent(s), 9 avec image
+KO   [Québec] Métro - https://journalmetro.com/feed/ - TimeoutError: The read operation timed out
+KO   [Québec] Métro Montréal - https://journalmetro.com/actualites/montreal/feed/ - TimeoutError: The read operation timed out
+OK   [Aéronautique] Aerobuzz - 9 récent(s), 0 avec image
+OK   [Aéronautique] Air Journal - 12 récent(s), 11 avec image
 OK   [Aéronautique] Aviation Magazine - 0 récent(s), 0 avec image
-OK   [Aéronautique] Avions Légendaires - 8 récent(s), 8 avec image
-OK   [Aéronautique] Forces Opérations Blog - 2 récent(s), 0 avec image
+OK   [Aéronautique] Avions Légendaires - 9 récent(s), 9 avec image
+OK   [Aéronautique] Forces Opérations Blog - 1 récent(s), 0 avec image
 OK   [Aéronautique] Journal de l'Aviation - 0 récent(s), 0 avec image
 OK   [Aéronautique] Opex360 - 9 récent(s), 0 avec image
-OK   [Cinéma] 20 Minutes Cinéma - 2 récent(s), 2 avec image
+OK   [Cinéma] 20 Minutes Cinéma - 3 récent(s), 3 avec image
 OK   [Cinéma] Allociné Cinéma - 12 récent(s), 12 avec image
 OK   [Cinéma] Cinéséries - 3 récent(s), 3 avec image
-OK   [Cinéma] France Info Cinéma - 12 récent(s), 12 avec image
-OK   [Cinéma] Konbini Cinéma - 7 récent(s), 7 avec image
-OK   [Cinéma] L'Obs Cinéma - 4 récent(s), 1 avec image
+OK   [Cinéma] France Info Cinéma - 8 récent(s), 8 avec image
+OK   [Cinéma] Konbini Cinéma - 6 récent(s), 6 avec image
+OK   [Cinéma] L'Obs Cinéma - 1 récent(s), 0 avec image
 OK   [Cinéma] Le Bleu du Miroir - 3 récent(s), 0 avec image
 OK   [Cinéma] Le Figaro Cinéma - 7 récent(s), 7 avec image
-OK   [Cinéma] Le Monde Cinéma - 4 récent(s), 4 avec image
+OK   [Cinéma] Le Monde Cinéma - 6 récent(s), 6 avec image
 OK   [Cinéma] Libération Cinéma - 1 récent(s), 0 avec image
-OK   [Cinéma] Numerama Ciné - 11 récent(s), 11 avec image
-OK   [Cinéma] Télérama Cinéma - 8 récent(s), 8 avec image
-OK   [Cinéma] aVoir-aLire - 7 récent(s), 7 avec image
+OK   [Cinéma] Numerama Ciné - 5 récent(s), 5 avec image
+OK   [Cinéma] Télérama Cinéma - 11 récent(s), 11 avec image
+OK   [Cinéma] aVoir-aLire - 6 récent(s), 6 avec image
 OK   [Cinéma] Écran Large - 12 récent(s), 12 avec image
 OK   [Esport] 20 Minutes Sport - 0 récent(s), 0 avec image
 OK   [Esport] Actugaming - 0 récent(s), 0 avec image
@@ -47,70 +49,70 @@ OK   [Esport] Jeuxvideo.com - 0 récent(s), 0 avec image
 OK   [Esport] Konbini - 0 récent(s), 0 avec image
 OK   [Esport] Korben - 0 récent(s), 0 avec image
 OK   [Esport] Le Figaro Sport - 0 récent(s), 0 avec image
-OK   [Esport] Le Monde Jeux vidéo - 1 récent(s), 1 avec image
+OK   [Esport] Le Monde Jeux vidéo - 0 récent(s), 0 avec image
 OK   [Esport] Le Monde Sport - 0 récent(s), 0 avec image
 OK   [Esport] Les Numériques - 0 récent(s), 0 avec image
 OK   [Esport] Next - 0 récent(s), 0 avec image
 OK   [Esport] Numerama Jeux vidéo - 0 récent(s), 0 avec image
 OK   [Esport] Phonandroid - 0 récent(s), 0 avec image
-OK   [Esport] Team aAa - 13 récent(s), 0 avec image
+OK   [Esport] Team aAa - 17 récent(s), 0 avec image
 OK   [Esport] Tom's Hardware - 0 récent(s), 0 avec image
 OK   [Esport] Xboxygen - 0 récent(s), 0 avec image
-OK   [Finance] 20 Minutes Économie - 6 récent(s), 6 avec image
-OK   [Finance] Alternatives Économiques - 5 récent(s), 5 avec image
+OK   [Finance] 20 Minutes Économie - 5 récent(s), 5 avec image
+OK   [Finance] Alternatives Économiques - 4 récent(s), 4 avec image
 OK   [Finance] BFM Business - 12 récent(s), 12 avec image
 OK   [Finance] Cryptoast - 6 récent(s), 0 avec image
 OK   [Finance] France Info Économie - 12 récent(s), 12 avec image
 OK   [Finance] Journal du Coin - 1 récent(s), 0 avec image
-OK   [Finance] L'Express Économie - 7 récent(s), 7 avec image
-OK   [Finance] L'Obs Économie - 4 récent(s), 3 avec image
-OK   [Finance] Le Figaro Bourse - 1 récent(s), 1 avec image
-OK   [Finance] Le Figaro Conjoncture - 4 récent(s), 4 avec image
-OK   [Finance] Le Figaro Économie - 12 récent(s), 12 avec image
-OK   [Finance] Le Monde Argent - 2 récent(s), 2 avec image
-OK   [Finance] Le Monde Entreprises - 12 récent(s), 12 avec image
+OK   [Finance] L'Express Économie - 6 récent(s), 6 avec image
+OK   [Finance] L'Obs Économie - 3 récent(s), 1 avec image
+OK   [Finance] Le Figaro Bourse - 0 récent(s), 0 avec image
+OK   [Finance] Le Figaro Conjoncture - 5 récent(s), 5 avec image
+OK   [Finance] Le Figaro Économie - 12 récent(s), 11 avec image
+OK   [Finance] Le Monde Argent - 3 récent(s), 3 avec image
+OK   [Finance] Le Monde Entreprises - 10 récent(s), 10 avec image
 OK   [Finance] Le Monde Économie - 12 récent(s), 12 avec image
 OK   [Finance] Le Revenu - 12 récent(s), 12 avec image
 OK   [High-Tech] BFM Tech - 12 récent(s), 12 avec image
 OK   [High-Tech] Clubic - 12 récent(s), 12 avec image
-OK   [High-Tech] Frandroid - 12 récent(s), 12 avec image
-OK   [High-Tech] Génération NT - 12 récent(s), 12 avec image
-OK   [High-Tech] Korben - 6 récent(s), 6 avec image
-OK   [High-Tech] Le Monde Pixels - 12 récent(s), 12 avec image
-OK   [High-Tech] Les Numériques - 12 récent(s), 12 avec image
-OK   [High-Tech] Next - 9 récent(s), 8 avec image
+OK   [High-Tech] Frandroid - 12 récent(s), 11 avec image
+OK   [High-Tech] Génération NT - 12 récent(s), 10 avec image
+OK   [High-Tech] Korben - 10 récent(s), 10 avec image
+OK   [High-Tech] Le Monde Pixels - 8 récent(s), 8 avec image
+OK   [High-Tech] Les Numériques - 12 récent(s), 11 avec image
+OK   [High-Tech] Next - 1 récent(s), 1 avec image
 OK   [High-Tech] Numerama - 12 récent(s), 12 avec image
-OK   [High-Tech] Phonandroid - 12 récent(s), 12 avec image
-OK   [High-Tech] Tom's Hardware - 3 récent(s), 3 avec image
+OK   [High-Tech] Phonandroid - 6 récent(s), 6 avec image
+OK   [High-Tech] Tom's Hardware - 1 récent(s), 1 avec image
 OK   [High-Tech] ZDNet - 12 récent(s), 12 avec image
-OK   [Jeux-Vidéo] Actugaming - 3 récent(s), 3 avec image
+OK   [Jeux-Vidéo] Actugaming - 2 récent(s), 2 avec image
 OK   [Jeux-Vidéo] Gameblog - 12 récent(s), 12 avec image
 OK   [Jeux-Vidéo] Gamekult - 12 récent(s), 12 avec image
-OK   [Jeux-Vidéo] Gamergen - 0 récent(s), 0 avec image
-OK   [Jeux-Vidéo] IGN France - 12 récent(s), 12 avec image
+OK   [Jeux-Vidéo] Gamergen - 1 récent(s), 1 avec image
+OK   [Jeux-Vidéo] IGN France - 8 récent(s), 8 avec image
 OK   [Jeux-Vidéo] JeuxActu - 0 récent(s), 0 avec image
 OK   [Jeux-Vidéo] Jeuxvideo.com - 12 récent(s), 12 avec image
 OK   [Jeux-Vidéo] Le Monde Jeux vidéo - 2 récent(s), 2 avec image
-OK   [Jeux-Vidéo] Nintendo-Town - 10 récent(s), 7 avec image
-OK   [Jeux-Vidéo] Numerama Jeux vidéo - 3 récent(s), 3 avec image
+OK   [Jeux-Vidéo] Nintendo-Town - 10 récent(s), 5 avec image
+OK   [Jeux-Vidéo] Numerama Jeux vidéo - 1 récent(s), 1 avec image
 OK   [Jeux-Vidéo] Xboxygen - 12 récent(s), 12 avec image
-OK   [Politique française] 20 Minutes - 7 récent(s), 7 avec image
+OK   [Politique française] 20 Minutes - 8 récent(s), 8 avec image
 OK   [Politique française] BFM TV - 12 récent(s), 12 avec image
-OK   [Politique française] France Info - 12 récent(s), 12 avec image
+OK   [Politique française] France Info - 10 récent(s), 10 avec image
 OK   [Politique française] L'Express - 6 récent(s), 6 avec image
-OK   [Politique française] L'Obs - 7 récent(s), 3 avec image
-OK   [Politique française] LCP - 1 récent(s), 1 avec image
+OK   [Politique française] L'Obs - 10 récent(s), 6 avec image
+OK   [Politique française] LCP - 0 récent(s), 0 avec image
 OK   [Politique française] Le Figaro - 2 récent(s), 2 avec image
 OK   [Politique française] Le JDD - 12 récent(s), 12 avec image
 OK   [Politique française] Le Monde - 12 récent(s), 12 avec image
-OK   [Politique française] Les Décodeurs - 6 récent(s), 6 avec image
-OK   [Politique française] Libération - 9 récent(s), 0 avec image
+OK   [Politique française] Les Décodeurs - 5 récent(s), 5 avec image
+OK   [Politique française] Libération - 10 récent(s), 0 avec image
 OK   [Politique française] Mediapart - 10 récent(s), 10 avec image
 OK   [Politique française] Public Sénat - 1 récent(s), 1 avec image
 OK   [Politique française] Sud Ouest - 12 récent(s), 12 avec image
-OK   [Politique française] Valeurs actuelles - 10 récent(s), 0 avec image
-OK   [Québec] 24 heures - 7 récent(s), 7 avec image
-OK   [Québec] L'actualité - 0 récent(s), 0 avec image
+OK   [Politique française] Valeurs actuelles - 10 récent(s), 1 avec image
+OK   [Québec] 24 heures - 6 récent(s), 6 avec image
+OK   [Québec] L'actualité - 1 récent(s), 0 avec image
 OK   [Québec] La Presse - 10 récent(s), 10 avec image
 OK   [Québec] La Presse Grand Montréal - 0 récent(s), 0 avec image
 OK   [Québec] La Presse Politique - 2 récent(s), 2 avec image
@@ -118,22 +120,20 @@ OK   [Québec] Le Devoir - 12 récent(s), 0 avec image
 OK   [Québec] Le Devoir Politique - 0 récent(s), 0 avec image
 OK   [Québec] Le Journal de Montréal - 12 récent(s), 12 avec image
 OK   [Québec] Le Journal de Québec - 12 récent(s), 12 avec image
-OK   [Québec] Métro - 0 récent(s), 0 avec image
-OK   [Québec] Métro Montréal - 0 récent(s), 0 avec image
-OK   [Québec] Radio-Canada - 12 récent(s), 12 avec image
+OK   [Québec] Radio-Canada - 12 récent(s), 11 avec image
 OK   [Québec] TVA Nouvelles - 12 récent(s), 12 avec image
-OK   [Sport] 20 Minutes Football - 2 récent(s), 2 avec image
-OK   [Sport] 20 Minutes Sport - 8 récent(s), 8 avec image
+OK   [Sport] 20 Minutes Football - 1 récent(s), 1 avec image
+OK   [Sport] 20 Minutes Sport - 6 récent(s), 6 avec image
 OK   [Sport] 90min - 0 récent(s), 0 avec image
 OK   [Sport] But! Football Club - 12 récent(s), 12 avec image
 OK   [Sport] Foot Mercato - 12 récent(s), 12 avec image
 OK   [Sport] France Info Foot - 1 récent(s), 1 avec image
 OK   [Sport] France Info Sport - 12 récent(s), 12 avec image
-OK   [Sport] Le Monde Football - 3 récent(s), 3 avec image
-OK   [Sport] Le Monde Sport - 8 récent(s), 8 avec image
+OK   [Sport] Le Monde Football - 2 récent(s), 2 avec image
+OK   [Sport] Le Monde Sport - 7 récent(s), 7 avec image
 OK   [Sport] RMC Sport Football - 12 récent(s), 12 avec image
-OK   [Sport] RMC Sport Ligue 1 - 4 récent(s), 4 avec image
-OK   [Sport] RMC Sport Ligue des champions - 0 récent(s), 0 avec image
+OK   [Sport] RMC Sport Ligue 1 - 3 récent(s), 3 avec image
+OK   [Sport] RMC Sport Ligue des champions - 1 récent(s), 1 avec image
 OK   [Sport] RMC Sport Premier League - 12 récent(s), 12 avec image
 OK   [Sport] RMC Sport Transferts - 12 récent(s), 12 avec image
 OK   [Sport] So Foot - 12 récent(s), 12 avec image
