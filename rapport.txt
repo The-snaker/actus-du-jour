@@ -1,4 +1,4 @@
-Rapport du 2026-12-30T21:10:17.676617+00:00
+Rapport du 2026-12-31T05:54:39.793293+00:00
 Politique française: 15/15 sources OK | Jeux-Vidéo: 11/13 sources OK | Esport: 26/29 sources OK | High-Tech: 12/15 sources OK | Cinéma: 14/15 sources OK | Sport: 15/15 sources OK | Québec: 13/13 sources OK | Aéronautique: 7/7 sources OK | Finance: 15/15 sources OK
 KO   [Cinéma] Les Inrocks Cinéma - https://www.lesinrocks.com/cinema/feed/ - HTTPError: HTTP Error 404: Not Found
 KO   [Esport] Breakflip - https://www.breakflip.com/feed - HTTPError: HTTP Error 500: Internal Server Error
@@ -86,11 +86,11 @@ OK   [High-Tech] ZDNet - 12 récent(s), 11 avec image
 OK   [Jeux-Vidéo] Actugaming - 10 récent(s), 10 avec image
 OK   [Jeux-Vidéo] Gameblog - 12 récent(s), 12 avec image
 OK   [Jeux-Vidéo] Gamekult - 12 récent(s), 12 avec image
-OK   [Jeux-Vidéo] Gamergen - 3 récent(s), 3 avec image
+OK   [Jeux-Vidéo] Gamergen - 4 récent(s), 4 avec image
 OK   [Jeux-Vidéo] IGN France - 12 récent(s), 12 avec image
 OK   [Jeux-Vidéo] JeuxActu - 0 récent(s), 0 avec image
 OK   [Jeux-Vidéo] Jeuxvideo.com - 12 récent(s), 12 avec image
-OK   [Jeux-Vidéo] Le Monde Jeux vidéo - 1 récent(s), 1 avec image
+OK   [Jeux-Vidéo] Le Monde Jeux vidéo - 0 récent(s), 0 avec image
 OK   [Jeux-Vidéo] Nintendo-Town - 10 récent(s), 6 avec image
 OK   [Jeux-Vidéo] Numerama Jeux vidéo - 8 récent(s), 8 avec image
 OK   [Jeux-Vidéo] Xboxygen - 12 récent(s), 12 avec image
@@ -113,9 +113,9 @@ OK   [Québec] 24 heures - 3 récent(s), 3 avec image
 OK   [Québec] L'actualité - 0 récent(s), 0 avec image
 OK   [Québec] La Presse - 10 récent(s), 10 avec image
 OK   [Québec] La Presse Grand Montréal - 2 récent(s), 2 avec image
-OK   [Québec] La Presse Politique - 4 récent(s), 4 avec image
+OK   [Québec] La Presse Politique - 5 récent(s), 5 avec image
 OK   [Québec] Le Devoir - 12 récent(s), 0 avec image
-OK   [Québec] Le Devoir Politique - 8 récent(s), 0 avec image
+OK   [Québec] Le Devoir Politique - 5 récent(s), 0 avec image
 OK   [Québec] Le Journal de Montréal - 12 récent(s), 12 avec image
 OK   [Québec] Le Journal de Québec - 12 récent(s), 12 avec image
 OK   [Québec] Métro - 3 récent(s), 3 avec image
@@ -127,13 +127,13 @@ OK   [Sport] 20 Minutes Sport - 12 récent(s), 11 avec image
 OK   [Sport] 90min - 0 récent(s), 0 avec image
 OK   [Sport] But! Football Club - 12 récent(s), 12 avec image
 OK   [Sport] Foot Mercato - 12 récent(s), 12 avec image
-OK   [Sport] France Info Foot - 7 récent(s), 7 avec image
+OK   [Sport] France Info Foot - 6 récent(s), 6 avec image
 OK   [Sport] France Info Sport - 12 récent(s), 12 avec image
 OK   [Sport] Le Monde Football - 3 récent(s), 3 avec image
 OK   [Sport] Le Monde Sport - 5 récent(s), 5 avec image
 OK   [Sport] RMC Sport Football - 12 récent(s), 12 avec image
 OK   [Sport] RMC Sport Ligue 1 - 8 récent(s), 7 avec image
-OK   [Sport] RMC Sport Ligue des champions - 1 récent(s), 1 avec image
+OK   [Sport] RMC Sport Ligue des champions - 0 récent(s), 0 avec image
 OK   [Sport] RMC Sport Premier League - 12 récent(s), 11 avec image
 OK   [Sport] RMC Sport Transferts - 12 récent(s), 12 avec image
 OK   [Sport] So Foot - 12 récent(s), 12 avec image
